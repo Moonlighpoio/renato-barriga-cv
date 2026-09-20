@@ -1,0 +1,10 @@
+## Configuraciones de VS Code
+.vscode/
+*.code-workspace
+
+## Sistema
+.DS_Store
+Thumbs.db
+
+## Logs
+*.log
