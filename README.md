@@ -24,3 +24,4 @@ https://Moonlighpoio.github.io/renato-barriga-cv
 | `script.js` | Interacciones (tema, menú, animaciones) |
 | `foto.png`  | Fotografía de perfil                  |
 | `cert*.png` | Capturas de certificados              |
+| `assets/logos/` | Logos de tecnologías y redes sociales |
