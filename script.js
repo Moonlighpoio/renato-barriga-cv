@@ -1,26 +1,3 @@
-// Tema oscuro (por defecto) / claro
-const themeToggle = document.getElementById("theme-toggle");
-const themeColor = document.querySelector('meta[name="theme-color"]');
-
-function applyTheme(theme) {
-  document.documentElement.setAttribute("data-theme", theme);
-  themeToggle.setAttribute("aria-pressed", String(theme === "dark"));
-  themeToggle.setAttribute(
-    "aria-label",
-    theme === "dark" ? "Activar tema claro" : "Activar tema oscuro"
-  );
-  themeColor.setAttribute("content", theme === "dark" ? "#060a14" : "#f4f7fd");
-}
-
-applyTheme(localStorage.getItem("theme") === "light" ? "light" : "dark");
-
-themeToggle.addEventListener("click", () => {
-  const current = document.documentElement.getAttribute("data-theme");
-  const next = current === "dark" ? "light" : "dark";
-  applyTheme(next);
-  localStorage.setItem("theme", next);
-});
-
 // Menú móvil
 const menuToggle = document.getElementById("menu-toggle");
 const navMenu = document.getElementById("nav-menu");

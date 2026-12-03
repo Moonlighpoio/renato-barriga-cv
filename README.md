@@ -12,7 +12,7 @@ https://Moonlighpoio.github.io/renato-barriga-cv
 ## Tecnologías
 
 - HTML5, CSS3, JavaScript vanilla
-- Tema oscuro con degradado y variante clara
+- Tema oscuro con degradado
 - Diseño totalmente responsive
 - Logos locales de tecnologías y redes sociales
 
